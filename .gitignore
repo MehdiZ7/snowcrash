@@ -1,0 +1,38 @@
+# Build artifacts
+*.o
+*.a
+*.so
+*.out
+*.exe
+a.out
+build/
+bin/
+obj/
+dist/
+*.dSYM/
+
+# Dependencies
+node_modules/
+vendor/
+.venv/
+venv/
+
+# Logs & temp files
+*.log
+*.tmp
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# Environment & secrets
+.env
+.env.*
+*.pem
+*.key
+
+# IDE / editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
